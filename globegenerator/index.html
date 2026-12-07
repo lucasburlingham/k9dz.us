@@ -29,6 +29,7 @@
 	<form method="post" enctype="multipart/form-data">
 		<input type="file" name="file" id="file" accept=".adi,.adif,.log">
 	</form>
+	<p id="status" role="status"></p>
 
 	<h2>Your Globe</h2>
 	<div id="preview_globe"></div>
@@ -39,145 +40,167 @@
 	<pre id="globe_source"></pre>
 	<button id="copy_globe_source" disabled>Click to copy source to clipboard</button>
 	<br>
-	<small>Yet to be implimented, I apologize for the inconvenience. Check this page's source code with
-		<kbd>CTRL+SHIFT+U</kbd>.
-		Copy the <code>arcsData</code> array and use it for the <code>coords</code> variable.
+	<small>Copy the <code>arcsData</code> array and use it for the <code>coords</code> variable.
 		<br> Don't forget to grab the <code>/assets/js/gridstuff.js</code> file.
 	</small>
 
 	<script src="//unpkg.com/globe.gl"></script>
 	<script src="/assets/js/gridstuff.js"></script>
 	<script>
-		// Prevent default and upload locally for processing with JS
 		const form = document.querySelector('form');
-		form.addEventListener('submit', (event) => {
-			event.preventDefault();
-		});
-
-		// Get file input element
 		const fileInput = document.getElementById('file');
+		const status = document.getElementById('status');
+		const source = document.getElementById('globe_source');
+		const copyButton = document.getElementById('copy_globe_source');
+		let globe;
+		let selection = 0;
 
-		// Listen for file selection
-		fileInput.addEventListener('change', (event) => {
-			const file = event.target.files[0];
-			const reader = new FileReader();
-
-			// // Read file as text
-			reader.readAsText(file);
-
-			// Listen for file load
-			reader.addEventListener('load', (event) => {
-				const adif = event.target.result;
-
-				console.debug(adif);
-
-				// Process it
-				processAdif(adif);
-			});
-
-		});
-
-		// Process ADIF file
-		function processAdif(adif) {
-			// Get all instances of <grid:[0-9]> and <my_gridsquare found in the adif file
-			const gridRegex = /<gridsquare:[4|6|8]>([A-Za-z0-9]{4,6})/g;
-			const myGridRegex = /<my_gridsquare:[4|6|8]>([A-Za-z0-9]{4,6})/g;
-
-			const grids = adif.match(gridRegex);
-			const myGrids = adif.match(myGridRegex);
-
-			// console.log("Remote Grids: ", grids);
-			// console.log("Local Grids: ", myGrids);
-
-
-			// Remove the <gridsquare:6> and <my_gridsquare:6> tags
-			const cleanGrids = grids ? grids.map(grid => grid.replace(/<gridsquare:[4|6|8]>/, '')) : [];
-			const cleanMyGrids = myGrids ? myGrids.map(grid => grid.replace(/<my_gridsquare:[4|6|8]>/, '')) : [];
-
-			console.log("Remote Grids: ", cleanGrids);
-			console.log("Local Grids: ", cleanMyGrids);
-
-			// Throw an alert if there are differing numbers of grids
-			if (cleanGrids.length !== cleanMyGrids.length) {
-				alert("The number of grids in the file does not match the number of grids in the my_gridsquare field. This may occur if a grid is missing in a QSO, the tag count check isn't correct, or if you have mixed capitalization in gridsquares. Especially check IOTA logs.");
+		form.addEventListener('submit', event => event.preventDefault());
+		fileInput.addEventListener('change', () => {
+			const currentSelection = ++selection;
+			const file = fileInput.files[0];
+			source.textContent = '';
+			copyButton.disabled = true;
+			if (globe) globe.arcsData([]);
+			if (!file) {
+				status.textContent = 'No file selected.';
 				return;
 			}
-
-
-			coords = generateGlobeSource(cleanMyGrids, cleanGrids);
-
-			// Display globe
-			globe = new Globe(document.getElementById('preview_globe'))
-				.globeImageUrl('//unpkg.com/three-globe/example/img/earth-night.jpg')
-				.arcsData(coords)
-				.arcColor('color')
-				.arcDashAnimateTime(2000)
-				.showAtmosphere(true)
-				.arcDashLength(() => Math.random())
-				.arcDashGap(() => Math.random())
-				.arcDashAnimateTime(() => Math.random() * 4000 + 500)
-				.pointOfView({ lat: "00.0", lng: "00.0", altitude: 2 });
-		}
-
-		// Generate globe source code
-		function generateGlobeSource(localGrids, remoteGrids) {
-			console.log("Grids", localGrids, remoteGrids);
-
-			// Convert grids to Coordinates via HamGridSquare.toLatLon
-			const localCoords = localGrids.map(grid => HamGridSquare.toLatLon(grid));
-			const remoteCoords = remoteGrids.map(grid => HamGridSquare.toLatLon(grid));
-
-			console.log("Local Coords", localCoords);
-			console.log("Remote Coords", remoteCoords);
-
-			return arcGrids(localCoords, remoteCoords);
-		}
-
-		// Generate arcs for globe
-		function arcGrids(localCoords, remoteCoords) {
-			// arcs from source to qso
-			const arcsData = localCoords.map((source, i) => ({
-				startLat: source[0],
-				startLng: source[1],
-				endLat: remoteCoords[i][0],
-				endLng: remoteCoords[i][1],
-				color: ['red', 'white', 'blue', 'green'][Math.round(Math.random() * 3)]
-			}));
-
-			console.log("Arcs", arcsData);
-
-			// Generate globe source code
-			const globeSource = arcsData.map((arc, i) => {
-				return `{
-					startLat: ${arc.startLat},
-					startLng: ${arc.startLng},
-					endLat: ${arc.endLat},
-					endLng: ${arc.endLng},
-					color: '${arc.color}'
-				}`;
+			status.textContent = 'Reading file...';
+			const reader = new FileReader();
+			reader.addEventListener('load', () => {
+				if (currentSelection === selection) processAdif(reader.result);
 			});
+			reader.addEventListener('error', () => {
+				if (currentSelection === selection) status.textContent = 'Could not read the file.';
+			});
+			reader.readAsText(file);
+		});
 
-			console.log("Globe Source", globeSource);
-
-			// Display globe source code
-			const globeSourceElement = document.getElementById('globe_source');
-			globeSourceElement.innerText = `const arcsData = [${globeSource.join(',\n')}];`;
-
-			return arcsData;
+		// Lengths apply to values, so tags inside a value must not be interpreted.
+		function parseAdif(adif) {
+			let records = [];
+			let record = Object.create(null);
+			let malformed = false;
+			let hasFields = false;
+			let skipped = 0;
+			let position = 0;
+			while (position < adif.length) {
+				const start = adif.indexOf('<', position);
+				if (start === -1) break;
+				const end = adif.indexOf('>', start + 1);
+				const nested = adif.indexOf('<', start + 1);
+				if (end === -1 || (nested !== -1 && nested < end)) {
+					malformed = true;
+					if (nested === -1) break;
+					position = nested;
+					continue;
+				}
+				const tag = adif.slice(start + 1, end).trim();
+				position = end + 1;
+				if (/^eoh$/i.test(tag)) {
+					records = [];
+					skipped = 0;
+					record = Object.create(null);
+					malformed = false;
+					hasFields = false;
+				} else if (/^eor$/i.test(tag)) {
+					if (malformed) skipped++;
+					else records.push(record);
+					record = Object.create(null);
+					malformed = false;
+					hasFields = false;
+				} else {
+					const field = /^([a-z][a-z0-9_]*)\s*:\s*(\d+)(?:\s*:\s*[a-z])?$/i.exec(tag);
+					if (!field) {
+						malformed = true;
+						continue;
+					}
+					const length = Number(field[2]);
+					if (!Number.isSafeInteger(length)) {
+						malformed = true;
+						continue;
+					}
+					let valueEnd = position;
+					let remaining = length;
+					while (remaining > 0 && valueEnd < adif.length) {
+						valueEnd += adif.codePointAt(valueEnd) > 0xffff ? 2 : 1;
+						remaining--;
+					}
+					if (remaining) {
+						malformed = true;
+						break;
+					}
+					record[field[1].toLowerCase()] = adif.slice(position, valueEnd);
+					hasFields = true;
+					position = valueEnd;
+				}
+			}
+			if (hasFields || malformed) skipped++;
+			return { records, skipped };
 		}
 
-		// Copy source code to clipboard
-		const copyButton = document.getElementById('copy_globe_source');
-		copyButton.addEventListener('click', (event) => {
-			const source = document.getElementById('globe_source');
+		function gridToCoordinates(value) {
+			const grid = (value || '').trim().toUpperCase();
+			if (!/^[A-R]{2}\d{2}(?:[A-X]{2}(?:\d{2})?)?$/.test(grid)) return null;
+			const normalized = grid.slice(0, 4) + grid.slice(4, 6).toLowerCase();
+			const coords = HamGridSquare.toLatLon(normalized);
+			if (grid.length === 8) {
+				coords[0] += (Number(grid[7]) - 4.5) * 2.5 / 600;
+				coords[1] += (Number(grid[6]) - 4.5) * 5 / 600;
+			}
+			return coords;
+		}
+
+		function processAdif(adif) {
+			if (typeof HamGridSquare === 'undefined') {
+				status.textContent = 'Could not load the grid conversion library.';
+				return;
+			}
+			const parsed = parseAdif(adif);
+			const arcsData = [];
+			for (const record of parsed.records) {
+				const local = gridToCoordinates(record.my_gridsquare);
+				const remote = gridToCoordinates(record.gridsquare);
+				if (!local || !remote) {
+					parsed.skipped++;
+					continue;
+				}
+				arcsData.push({
+					startLat: local[0], startLng: local[1],
+					endLat: remote[0], endLng: remote[1],
+					color: ['red', 'white', 'blue', 'green'][Math.floor(Math.random() * 4)]
+				});
+			}
+			source.textContent = `const arcsData = ${JSON.stringify(arcsData, null, 2)};`;
+			copyButton.disabled = false;
+			status.textContent = `Converted ${arcsData.length} contact(s). Skipped ${parsed.skipped} malformed or incomplete record(s).`;
+
+			if (!globe) {
+				if (typeof Globe === 'undefined') {
+					status.textContent += ' Could not load the globe preview.';
+					return;
+				}
+				globe = new Globe(document.getElementById('preview_globe'))
+					.globeImageUrl('//unpkg.com/three-globe/example/img/earth-night.jpg')
+					.arcColor('color')
+					.showAtmosphere(true)
+					.arcDashLength(() => Math.random())
+					.arcDashGap(() => Math.random())
+					.arcDashAnimateTime(() => Math.random() * 4000 + 500)
+					.pointOfView({ lat: "00.0", lng: "00.0", altitude: 2 });
+			}
+			globe.arcsData(arcsData);
+		}
+
+		copyButton.addEventListener('click', () => {
 			const range = document.createRange();
 			range.selectNode(source);
 			window.getSelection().removeAllRanges();
 			window.getSelection().addRange(range);
-			document.execCommand('copy');
+			const copied = document.execCommand('copy');
 			window.getSelection().removeAllRanges();
-
-			alert('Source code copied to clipboard!');
+			status.textContent = copied ? 'Source code copied to clipboard.' : 'Could not copy source code. Please select and copy it manually.';
 		});
 	</script>
 </body>
