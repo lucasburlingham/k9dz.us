@@ -592,1346 +592,3202 @@
 		// HEY STUPID, INSTEAD OF TRYING TO REWRITE THIS HOW ABOUT YOU SCROLL DOWN ON THE GLOBE OUTPUT PAGE, YEAH?
 		// YOU ALREADY DID THIS TWICE, JUST COPY THE ARRAY FROM THE PAGE SOURCE. DUMMY. (talking to myself at 10pm, don't mind me)
 
-		const arcsData = [{
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 36.5,
-			endLng: -87,
-			color: 'green'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 25.5,
-			endLng: -81,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 49.5,
-			endLng: -95,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 49.5,
-			endLng: -95,
-			color: 'green'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 30.5,
-			endLng: -97,
-			color: 'green'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -3.5,
-			endLng: -79,
-			color: 'green'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'green'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 18.5,
-			endLng: -67,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -34.5,
-			endLng: -59,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -23.5,
-			endLng: -47,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 14.5,
-			endLng: -61,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 41.5,
-			endLng: -105,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -39.5,
-			endLng: -73,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 38.5,
-			endLng: -107,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -34.854166666666664,
-			endLng: -56.208333333333336,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 35.5,
-			endLng: -107,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 48.5,
-			endLng: 135,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 39.5,
-			endLng: -119,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -26.5,
-			endLng: -49,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 43.5,
-			endLng: 141,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 33.5,
-			endLng: -111,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 45.5,
-			endLng: -109,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 34.770833333333336,
-			endLng: -112.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 9.5,
-			endLng: -79,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 19.5,
-			endLng: -99,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 33.5,
-			endLng: -111,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 32.5,
-			endLng: -111,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 48.5,
-			endLng: -53,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 18.5,
-			endLng: -69,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 33.5,
-			endLng: -101,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 34.5,
-			endLng: -79,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 13.5,
-			endLng: -61,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 41.5,
-			endLng: 3,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 60.5,
-			endLng: 25,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -33.5,
-			endLng: -71,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -20.5,
-			endLng: -55,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 36.5,
-			endLng: -115,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 39.5,
-			endLng: -105,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 17.5,
-			endLng: -63,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 36.5,
-			endLng: -115,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -33.5,
-			endLng: 151,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 18.5,
-			endLng: -69,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 18.520833333333332,
-			endLng: -72.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 31.895833333333332,
-			endLng: -114.375,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 38.229166666666664,
-			endLng: -107.45833333333333,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 43.3125,
-			endLng: -113.79166666666667,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 35.354166666666664,
-			endLng: -98.70833333333333,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 38.5,
-			endLng: -105,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 32.270833333333336,
-			endLng: -110.875,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 42.5,
-			endLng: 15,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 12.604166666666666,
-			endLng: -70.04166666666667,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 31.520833333333332,
-			endLng: -100.04166666666667,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 17.5,
-			endLng: -89,
-			color: 'white'
-		}, {
-			startLat: 35.5,
-			startLng: -79,
-			endLat: 35.729166666666664,
-			endLng: -120.54166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.5,
-			startLng: -79,
-			endLat: 45.645833333333336,
-			endLng: -122.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.5,
-			startLng: -79,
-			endLat: 45.0625,
-			endLng: -93.20833333333333,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 18.5,
-			endLng: -69,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 48.5,
-			endLng: 17,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: -5.5,
-			endLng: 13,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 41.5,
-			endLng: 1,
-			color: 'red'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.9375,
-			endLng: -105.04166666666667,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: -34.5,
-			endLng: -59,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: -22.229166666666668,
-			endLng: 166.45833333333334,
-			color: 'white'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 35.5,
-			endLng: -137,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.729166666666664,
-			endLng: -74.04166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.9375,
-			endLng: -74.20833333333333,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 45.5,
-			endLng: -75,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 41.5,
-			endLng: -85,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -83,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 30.5,
-			endLng: -97,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 43.1875,
-			endLng: 8.708333333333334,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 34.5,
-			endLng: -87,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 44.5,
-			endLng: 11,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 40.395833333333336,
-			endLng: -3.7083333333333335,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 52.5,
-			endLng: 7,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 45.645833333333336,
-			endLng: -93.04166666666667,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 36.5,
-			endLng: -97,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 20.5,
-			endLng: -75,
-			color: 'white'
-		}, {
-			startLat: 37.6875,
-			startLng: -89.375,
-			endLat: 43.020833333333336,
-			endLng: -70.875,
-			color: 'red'
-		}, {
-			startLat: 37.6875,
-			startLng: -89.375,
-			endLat: 18.5,
-			endLng: -67,
-			color: 'blue'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 40.770833333333336,
-			endLng: -74.29166666666667,
-			color: 'blue'
-		}, {
-			startLat: 33.6875,
-			startLng: -79.04166666666667,
-			endLat: 40.395833333333336,
-			endLng: -3.7083333333333335,
-			color: 'white'
-		}, {
-			startLat: 35.145833333333336,
-			startLng: -79.04166666666667,
-			endLat: 41.854166666666664,
-			endLng: -88.125,
-			color: 'blue'
-		}, {
-			startLat: 35.145833333333336,
-			startLng: -79.04166666666667,
-			endLat: 41.4375,
-			endLng: -82.04166666666667,
-			color: 'red'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.54166666666667,
-			endLat: 49.5,
-			endLng: -95,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.604166666666664,
-			endLng: -73.95833333333333,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 42.895833333333336,
-			endLng: -71.375,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 43.6875,
-			endLng: -76.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.895833333333336,
-			endLng: -81.20833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.770833333333336,
-			endLng: -73.45833333333333,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 33.395833333333336,
-			endLng: -87.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 44.020833333333336,
-			endLng: -78.625,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 39.854166666666664,
-			endLng: -78.04166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 35.270833333333336,
-			endLng: -82.45833333333333,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 43.395833333333336,
-			endLng: -72.375,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 35.770833333333336,
-			endLng: -86.875,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 27.854166666666668,
-			endLng: -82.70833333333333,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 43.395833333333336,
-			endLng: -83.625,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 40.6875,
-			endLng: -75.70833333333333,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.229166666666664,
-			endLng: -87.54166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 35.270833333333336,
-			endLng: -78.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 42.229166666666664,
-			endLng: -78.125,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.1875,
-			endLng: -85.625,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 32.6875,
-			endLng: -85.375,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 38.8125,
-			endLng: -78.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 28.104166666666668,
-			endLng: -80.625,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 44.020833333333336,
-			endLng: -84.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.145833333333336,
-			endLng: -76.625,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 39.854166666666664,
-			endLng: -90.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 26.604166666666668,
-			endLng: -81.875,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 39.979166666666664,
-			endLng: -94.29166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 27.770833333333332,
-			endLng: -82.70833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 41.520833333333336,
-			endLng: -72.79166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 43.1875,
-			endLng: -89.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.5625,
-			endLng: -84.375,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 38.395833333333336,
-			endLng: -82.29166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 44.729166666666664,
-			endLng: -104.875,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 55.479166666666664,
-			endLng: -116.29166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 40.1875,
-			endLng: -74.95833333333333,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 40.1875,
-			endLng: -75.04166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 42.729166666666664,
-			endLng: -84.45833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 28.104166666666668,
-			endLng: -80.625,
-			color: 'blue'
-		}, {
-			startLat: 35.5,
-			startLng: -79,
-			endLat: 17.229166666666668,
-			endLng: -88.875,
-			color: 'blue'
-		}, {
-			startLat: 35.5,
-			startLng: -79,
-			endLat: 28.895833333333332,
-			endLng: -92.45833333333333,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 41.6875,
-			endLng: -71.875,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 41.520833333333336,
-			endLng: -72.04166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.8125,
-			endLng: -86.04166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.979166666666664,
-			endLng: -86.375,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 41.895833333333336,
-			endLng: -71.125,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 42.604166666666664,
-			endLng: -83.125,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 39.5,
-			endLng: -89,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 39.145833333333336,
-			endLng: -82.29166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 37.5,
-			endLng: -89,
-			color: 'green'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 29.020833333333332,
-			endLng: -81.04166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 42.979166666666664,
-			endLng: -71.45833333333333,
-			color: 'blue'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.4375,
-			endLng: -84.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 33.4375,
-			endLng: -91.04166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.1875,
-			startLng: -78.875,
-			endLat: 40.395833333333336,
-			endLng: -74.20833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.9375,
-			endLng: -73.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -75,
-			color: 'white'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -73,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 39.5,
-			endLng: -85,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 38.5,
-			endLng: -87,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 40.3125,
-			endLng: -75.875,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 30.5,
-			endLng: -89,
-			color: 'green'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 42.5,
-			endLng: -71,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -75,
-			color: 'blue'
-		}, {
-			startLat: 33.8125,
-			startLng: -81.625,
-			endLat: 42.5,
-			endLng: -83,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 38.895833333333336,
-			endLng: -79.625,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.270833333333336,
-			endLng: -74.125,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 31.229166666666668,
-			endLng: -81.45833333333333,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 34.9375,
-			endLng: -78.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 30.4375,
-			endLng: -88.95833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.020833333333336,
-			endLng: -83.04166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 32.645833333333336,
-			endLng: -83.625,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 41.5,
-			endLng: -75,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 42.5,
-			endLng: -73,
-			color: 'blue'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 33.020833333333336,
-			endLng: -86.875,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.145833333333336,
-			endLng: -93.125,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.270833333333336,
-			endLng: -77.04166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 31.229166666666668,
-			endLng: -81.45833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 41.604166666666664,
-			endLng: -71.45833333333333,
-			color: 'red'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.270833333333336,
-			endLng: -74.125,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 16.8125,
-			endLng: -68.79166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 41.3125,
-			endLng: -81.375,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.479166666666664,
-			endLng: -76.79166666666667,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 43.5,
-			endLng: -5,
-			color: 'red'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -73,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 40.5,
-			endLng: -73,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 33.5,
-			endLng: -95,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 26.5,
-			endLng: -81,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.5,
-			endLng: -87,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 28.5,
-			endLng: -17,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 40.520833333333336,
-			endLng: -96.54166666666667,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 18.5,
-			endLng: -67,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 23.5,
-			endLng: -83,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 43.5,
-			endLng: -79,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 41.5,
-			endLng: -77,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 39.5,
-			endLng: -1,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 35.5,
-			endLng: -87,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 43.645833333333336,
-			endLng: 5.375,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 48.3125,
-			endLng: -0.7083333333333333,
-			color: 'white'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 35.729166666666664,
-			endLng: -89.70833333333333,
-			color: 'white'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 39.145833333333336,
-			endLng: -86.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 42.145833333333336,
-			endLng: -75.875,
-			color: 'white'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 38.979166666666664,
-			endLng: -84.29166666666667,
-			color: 'white'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 41.645833333333336,
-			endLng: -83.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 38.895833333333336,
-			endLng: -84.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 31.1875,
-			endLng: -85.375,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 39.979166666666664,
-			endLng: -86.04166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 32.4375,
-			endLng: -86.125,
-			color: 'white'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 41.270833333333336,
-			endLng: -81.79166666666667,
-			color: 'green'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 35.8125,
-			endLng: -86.625,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 33.270833333333336,
-			endLng: -86.79166666666667,
-			color: 'red'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 35.229166666666664,
-			endLng: -85.375,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 36.3125,
-			endLng: -86.625,
-			color: 'blue'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 42.4375,
-			endLng: -83.625,
-			color: 'red'
-		}, {
-			startLat: 35.229166666666664,
-			startLng: -78.95833333333333,
-			endLat: 35.020833333333336,
-			endLng: -78.95833333333333,
-			color: 'green'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 49.645833333333336,
-			endLng: 1.9583333333333333,
-			color: 'blue'
-		}, {
-			startLat: 33.895833333333336,
-			startLng: -81.625,
-			endLat: 44.979166666666664,
-			endLng: 8.041666666666666,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 32.354166666666664,
-			endLng: -64.70833333333333,
-			color: 'white'
-		}, {
-			startLat: 35.104166666666664,
-			startLng: -78.875,
-			endLat: 40.1875,
-			endLng: -75.04166666666667,
-			color: 'blue'
-		}, {
-			startLat: 33.770833333333336,
-			startLng: -81.625,
-			endLat: -3.5,
-			endLng: -79,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 46.104166666666664,
-			endLng: -89.875,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 33.979166666666664,
-			endLng: -86.45833333333333,
-			color: 'blue'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 30.645833333333332,
-			endLng: -96.375,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 42.979166666666664,
-			endLng: -78.625,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 42.145833333333336,
-			endLng: -79.95833333333333,
-			color: 'green'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 43.645833333333336,
-			endLng: -95.54166666666667,
-			color: 'blue'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 34.5,
-			endLng: -79,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 28.854166666666668,
-			endLng: -80.875,
-			color: 'blue'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 39.104166666666664,
-			endLng: -95.04166666666667,
-			color: 'white'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 32.729166666666664,
-			endLng: -94.125,
-			color: 'blue'
-		}, {
-			startLat: 39.145833333333336,
-			startLng: -86.54166666666667,
-			endLat: 35.5,
-			endLng: -95,
-			color: 'white'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 37.520833333333336,
-			endLng: -80.54166666666667,
-			color: 'red'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 29.5,
-			endLng: -99,
-			color: 'blue'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 35.5,
-			endLng: -121,
-			color: 'white'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 28.5,
-			endLng: -81,
-			color: 'blue'
-		}, {
-			startLat: 37.8125,
-			startLng: -89.20833333333333,
-			endLat: 28.5,
-			endLng: -81,
-			color: 'white'
-		}];
+		const arcsData = [
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.5,
+    "endLng": -87,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 25.5,
+    "endLng": -81,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 49.5,
+    "endLng": -95,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 49.5,
+    "endLng": -95,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 30.5,
+    "endLng": -97,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -3.5,
+    "endLng": -79,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 18.5,
+    "endLng": -67,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -34.5,
+    "endLng": -59,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -23.5,
+    "endLng": -47,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 14.5,
+    "endLng": -61,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.5,
+    "endLng": -105,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -39.5,
+    "endLng": -73,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.5,
+    "endLng": -107,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -34.854166666666664,
+    "endLng": -56.208333333333336,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.5,
+    "endLng": -107,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 48.5,
+    "endLng": 135,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -119,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -26.5,
+    "endLng": -49,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.5,
+    "endLng": 141,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 33.5,
+    "endLng": -111,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 45.5,
+    "endLng": -109,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 34.770833333333336,
+    "endLng": -112.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 9.5,
+    "endLng": -79,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 19.5,
+    "endLng": -99,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 33.5,
+    "endLng": -111,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 32.5,
+    "endLng": -111,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 48.5,
+    "endLng": -53,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 18.5,
+    "endLng": -69,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.5,
+    "endLng": -101,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.5,
+    "endLng": -79,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 13.5,
+    "endLng": -61,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.5,
+    "endLng": 3,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 60.5,
+    "endLng": 25,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -33.5,
+    "endLng": -71,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -20.5,
+    "endLng": -55,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.5,
+    "endLng": -115,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -105,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 17.5,
+    "endLng": -63,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.5,
+    "endLng": -115,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -33.5,
+    "endLng": 151,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 18.5,
+    "endLng": -69,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 18.520833333333332,
+    "endLng": -69.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.229166666666664,
+    "endLng": -111.70833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5625,
+    "endLng": -104.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.645833333333336,
+    "endLng": -111.125,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.6875,
+    "endLng": -96.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.5,
+    "endLng": -105,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.270833333333336,
+    "endLng": -110.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.5,
+    "endLng": 15,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 12.604166666666666,
+    "endLng": -70.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.854166666666664,
+    "endLng": -97.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 17.5,
+    "endLng": -89,
+    "color": "white"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 35.729166666666664,
+    "endLng": -120.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 45.645833333333336,
+    "endLng": -122.54166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 45.0625,
+    "endLng": -93.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 18.5,
+    "endLng": -69,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 48.5,
+    "endLng": 17,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": -5.5,
+    "endLng": 13,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 41.5,
+    "endLng": 1,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.9375,
+    "endLng": -105.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -34.5,
+    "endLng": -59,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": -22.229166666666668,
+    "endLng": 166.45833333333334,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.5,
+    "endLng": -137,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.729166666666664,
+    "endLng": -74.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.9375,
+    "endLng": -74.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 45.5,
+    "endLng": -75,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 41.5,
+    "endLng": -85,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -83,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 30.5,
+    "endLng": -97,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 44.520833333333336,
+    "endLng": 11.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 34.5,
+    "endLng": -87,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 44.5,
+    "endLng": 11,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.395833333333336,
+    "endLng": -3.7083333333333335,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 52.5,
+    "endLng": 7,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 45.645833333333336,
+    "endLng": -93.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.5,
+    "endLng": -97,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 20.5,
+    "endLng": -75,
+    "color": "red"
+  },
+  {
+    "startLat": 39.020833333333336,
+    "startLng": -86.70833333333333,
+    "endLat": 43.020833333333336,
+    "endLng": -70.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.020833333333336,
+    "startLng": -86.70833333333333,
+    "endLat": 18.5,
+    "endLng": -67,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 40.770833333333336,
+    "endLng": -74.29166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 33.6875,
+    "startLng": -79.04166666666667,
+    "endLat": 40.395833333333336,
+    "endLng": -3.7083333333333335,
+    "color": "green"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -79.04166666666667,
+    "endLat": 41.854166666666664,
+    "endLng": -88.125,
+    "color": "red"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -79.04166666666667,
+    "endLat": 41.4375,
+    "endLng": -82.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 49.5,
+    "endLng": -95,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.604166666666664,
+    "endLng": -73.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.895833333333336,
+    "endLng": -71.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.6875,
+    "endLng": -76.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.895833333333336,
+    "endLng": -81.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.770833333333336,
+    "endLng": -73.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.72708333333333,
+    "endLng": -85.27083333333334,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 45.35208333333333,
+    "endLng": -75.95416666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 41.1875,
+    "endLng": -75.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 35.270833333333336,
+    "endLng": -82.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 43.395833333333336,
+    "endLng": -72.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 35.770833333333336,
+    "endLng": -86.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 27.854166666666668,
+    "endLng": -82.70833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 44.731249999999996,
+    "endLng": -80.96249999999999,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 40.6875,
+    "endLng": -75.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.229166666666664,
+    "endLng": -87.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 35.270833333333336,
+    "endLng": -78.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 42.229166666666664,
+    "endLng": -78.125,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.1875,
+    "endLng": -85.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.6875,
+    "endLng": -85.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.13541666666667,
+    "endLng": -76.29583333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 28.104166666666668,
+    "endLng": -80.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.020833333333336,
+    "endLng": -84.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.145833333333336,
+    "endLng": -76.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.177083333333336,
+    "endLng": -87.87916666666666,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 26.604166666666668,
+    "endLng": -81.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.979166666666664,
+    "endLng": -94.29166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 27.770833333333332,
+    "endLng": -82.70833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 41.520833333333336,
+    "endLng": -72.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 43.1875,
+    "endLng": -89.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.5625,
+    "endLng": -84.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 38.395833333333336,
+    "endLng": -82.29166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 44.729166666666664,
+    "endLng": -104.875,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 55.479166666666664,
+    "endLng": -116.29166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 40.1875,
+    "endLng": -74.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 40.1875,
+    "endLng": -75.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 42.729166666666664,
+    "endLng": -84.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 28.104166666666668,
+    "endLng": -80.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 17.229166666666668,
+    "endLng": -88.875,
+    "color": "green"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 30.231250000000003,
+    "endLng": -89.78750000000001,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 41.6875,
+    "endLng": -71.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 41.520833333333336,
+    "endLng": -72.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.8125,
+    "endLng": -86.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.979166666666664,
+    "endLng": -86.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 41.895833333333336,
+    "endLng": -71.125,
+    "color": "green"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 42.604166666666664,
+    "endLng": -83.125,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 39.5,
+    "endLng": -89,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 39.145833333333336,
+    "endLng": -82.29166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 37.5,
+    "endLng": -89,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 29.020833333333332,
+    "endLng": -81.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 42.979166666666664,
+    "endLng": -71.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.4375,
+    "endLng": -84.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 33.4375,
+    "endLng": -91.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.1875,
+    "startLng": -78.875,
+    "endLat": 40.395833333333336,
+    "endLng": -74.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.9375,
+    "endLng": -73.95833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -75,
+    "color": "white"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -73,
+    "color": "red"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 39.5,
+    "endLng": -85,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 38.5,
+    "endLng": -87,
+    "color": "red"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 40.3125,
+    "endLng": -75.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 30.5,
+    "endLng": -89,
+    "color": "green"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 42.5,
+    "endLng": -71,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -75,
+    "color": "red"
+  },
+  {
+    "startLat": 35.145833333333336,
+    "startLng": -78.95833333333333,
+    "endLat": 42.5,
+    "endLng": -83,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.229166666666664,
+    "endLng": -76.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.604166666666664,
+    "endLng": -71.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.229166666666668,
+    "endLng": -81.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.9375,
+    "endLng": -78.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 30.4375,
+    "endLng": -88.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.020833333333336,
+    "endLng": -83.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.645833333333336,
+    "endLng": -83.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.5,
+    "endLng": -75,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.5,
+    "endLng": -73,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.020833333333336,
+    "endLng": -86.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.49375,
+    "endLng": -90.4875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.270833333333336,
+    "endLng": -77.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.229166666666668,
+    "endLng": -81.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.604166666666664,
+    "endLng": -71.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.604166666666664,
+    "endLng": -71.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 18.145833333333332,
+    "endLng": -66.125,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.3125,
+    "endLng": -81.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.8125,
+    "endLng": -74.125,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 43.5,
+    "endLng": -5,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -73,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.5,
+    "endLng": -73,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 33.5,
+    "endLng": -95,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 26.5,
+    "endLng": -81,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.5,
+    "endLng": -87,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 28.5,
+    "endLng": -17,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 40.520833333333336,
+    "endLng": -96.54166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 18.5,
+    "endLng": -67,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 23.5,
+    "endLng": -83,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 43.5,
+    "endLng": -79,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 41.5,
+    "endLng": -77,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.5,
+    "endLng": -1,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 35.5,
+    "endLng": -87,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 44.979166666666664,
+    "endLng": 8.041666666666666,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 49.645833333333336,
+    "endLng": 1.9583333333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 37.0625,
+    "endLng": -87.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 39.145833333333336,
+    "endLng": -86.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 42.145833333333336,
+    "endLng": -75.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 38.979166666666664,
+    "endLng": -84.29166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 41.645833333333336,
+    "endLng": -83.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 38.895833333333336,
+    "endLng": -84.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 31.1875,
+    "endLng": -85.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 39.979166666666664,
+    "endLng": -86.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 32.4375,
+    "endLng": -86.125,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 41.270833333333336,
+    "endLng": -81.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 35.8125,
+    "endLng": -86.625,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 33.270833333333336,
+    "endLng": -86.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 35.229166666666664,
+    "endLng": -85.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 36.3125,
+    "endLng": -86.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 42.4375,
+    "endLng": -83.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 35.020833333333336,
+    "endLng": -78.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 49.645833333333336,
+    "endLng": 1.9583333333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.229166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": 44.979166666666664,
+    "endLng": 8.041666666666666,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.354166666666664,
+    "endLng": -64.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.1875,
+    "endLng": -75.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.95833333333333,
+    "endLat": -3.5,
+    "endLng": -79,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 46.104166666666664,
+    "endLng": -89.875,
+    "color": "red"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 33.979166666666664,
+    "endLng": -86.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 30.645833333333332,
+    "endLng": -96.375,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 42.979166666666664,
+    "endLng": -78.625,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 42.145833333333336,
+    "endLng": -79.95833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 43.645833333333336,
+    "endLng": -95.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 34.5,
+    "endLng": -79,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 28.854166666666668,
+    "endLng": -80.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 39.104166666666664,
+    "endLng": -95.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 32.729166666666664,
+    "endLng": -94.125,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 35.5,
+    "endLng": -95,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 38.854166666666664,
+    "endLng": -77.875,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 29.5,
+    "endLng": -99,
+    "color": "red"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 35.5,
+    "endLng": -121,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 28.5,
+    "endLng": -81,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 28.5,
+    "endLng": -81,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 33.5625,
+    "endLng": -82.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 34.1875,
+    "endLng": -81.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 33.645833333333336,
+    "endLng": -78.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 41.5625,
+    "endLng": -84.20833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 41.6875,
+    "endLng": -84.29166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 34.104166666666664,
+    "endLng": -86.375,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 33.770833333333336,
+    "endLng": -86.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 17.229166666666668,
+    "endLng": -88.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.5,
+    "startLng": -79,
+    "endLat": 30.231250000000003,
+    "endLng": -89.78750000000001,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 18.4375,
+    "endLng": -70.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.854166666666664,
+    "endLng": -76.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.895833333333336,
+    "endLng": -81.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.91041666666667,
+    "endLng": -83.3375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.0625,
+    "endLng": -86.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.145833333333336,
+    "endLng": -82.29166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.395833333333336,
+    "endLng": -79.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.020833333333336,
+    "endLng": -84.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.395833333333336,
+    "endLng": -84.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.229166666666664,
+    "endLng": -87.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.229166666666664,
+    "endLng": -87.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.6875,
+    "endLng": -83.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.0625,
+    "endLng": -82.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.4375,
+    "endLng": -84.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.854166666666664,
+    "endLng": -78.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.395833333333336,
+    "endLng": -84.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.604166666666664,
+    "endLng": -83.125,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.1875,
+    "endLng": -84.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.354166666666664,
+    "endLng": -86.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.145833333333336,
+    "endLng": -76.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.645833333333336,
+    "endLng": -84.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.1875,
+    "endLng": -110.70833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.1875,
+    "endLng": -83.95833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 45.104166666666664,
+    "endLng": -64.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.59791666666666,
+    "endLng": -85.97083333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.979166666666664,
+    "endLng": -83.625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.145833333333336,
+    "endLng": -80.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.104166666666664,
+    "endLng": -89.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.86458333333333,
+    "endLng": -80.27083333333334,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.145833333333332,
+    "endLng": -81.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.520833333333336,
+    "endLng": -79.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.854166666666664,
+    "endLng": -78.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.0625,
+    "endLng": -76.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.08958333333333,
+    "endLng": -91.27916666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.9375,
+    "endLng": -78.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.520833333333336,
+    "endLng": -84.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.979166666666664,
+    "endLng": -75.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.604166666666664,
+    "endLng": -83.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.5625,
+    "endLng": -75.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.979166666666664,
+    "endLng": -81.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.520833333333336,
+    "endLng": -81.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.802083333333336,
+    "endLng": -86.1375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.520833333333336,
+    "endLng": -86.70833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.979166666666664,
+    "endLng": -78.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.1875,
+    "endLng": -88.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.354166666666664,
+    "endLng": -76.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.389583333333334,
+    "endLng": -81.59583333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.479166666666664,
+    "endLng": -77.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.84791666666666,
+    "endLng": -84.1375,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.768750000000004,
+    "endLng": -80.3375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 28.5625,
+    "endLng": -82.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.5625,
+    "endLng": -85.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.0625,
+    "endLng": -86.375,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 46.854166666666664,
+    "endLng": -95.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.604166666666664,
+    "endLng": -83.125,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.5,
+    "endLng": -91,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.895833333333336,
+    "endLng": -92.625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.979166666666664,
+    "endLng": -91.70833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.356249999999996,
+    "endLng": -77.40416666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.6875,
+    "endLng": -84.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.6875,
+    "endLng": -84.625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.4375,
+    "endLng": -83.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.854166666666664,
+    "endLng": -73.125,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.3125,
+    "endLng": -75.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.895833333333336,
+    "endLng": -85.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 44.50208333333334,
+    "endLng": -87.95416666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.1875,
+    "endLng": -83.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.1875,
+    "endLng": -83.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.479166666666664,
+    "endLng": -80.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.4375,
+    "endLng": -84.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.979166666666664,
+    "endLng": -79.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.729166666666664,
+    "endLng": -79.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.389583333333334,
+    "endLng": -81.59583333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.854166666666664,
+    "endLng": -78.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.66875,
+    "endLng": -85.2625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.354166666666664,
+    "endLng": -84.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.18125,
+    "endLng": -85.07083333333334,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.0625,
+    "endLng": -81.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.520833333333336,
+    "endLng": -77.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.895833333333336,
+    "endLng": -77.29166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.8125,
+    "endLng": -76.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.104166666666664,
+    "endLng": -77.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.479166666666664,
+    "endLng": -83.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.9375,
+    "endLng": -78.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.854166666666664,
+    "endLng": -85.29166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.395833333333336,
+    "endLng": -79.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.3125,
+    "endLng": -80.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.0625,
+    "endLng": -85.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.479166666666664,
+    "endLng": -81.125,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.270833333333336,
+    "endLng": -81.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.645833333333336,
+    "endLng": -78.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.5625,
+    "endLng": -76.125,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.479166666666664,
+    "endLng": -77.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.520833333333336,
+    "endLng": -79.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.479166666666664,
+    "endLng": -77.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.145833333333336,
+    "endLng": -82.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.6875,
+    "endLng": -82.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.395833333333336,
+    "endLng": -84.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.235416666666666,
+    "endLng": -81.50416666666668,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.229166666666664,
+    "endLng": -84.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.979166666666664,
+    "endLng": -83.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.66458333333333,
+    "endLng": -81.0125,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.66458333333333,
+    "endLng": -81.0125,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.979166666666664,
+    "endLng": -74.29166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.952083333333334,
+    "endLng": -78.30416666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.479166666666664,
+    "endLng": -83.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.77291666666667,
+    "endLng": -78.8625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.645833333333336,
+    "endLng": -85.54166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 29.770833333333332,
+    "endLng": -82.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.770833333333336,
+    "endLng": -81.20833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.3125,
+    "endLng": -81.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.6875,
+    "endLng": -85.125,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.395833333333336,
+    "endLng": -82.625,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.270833333333336,
+    "endLng": -74.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 28.604166666666668,
+    "endLng": -82.20833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.31875,
+    "endLng": -84.82916666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.86458333333333,
+    "endLng": -80.27083333333334,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.979166666666664,
+    "endLng": -79.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.770833333333336,
+    "endLng": -86.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.947916666666664,
+    "endLng": -81.77083333333334,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.020833333333336,
+    "endLng": -83.625,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.770833333333336,
+    "endLng": -81.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.979166666666664,
+    "endLng": -81.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 29.61041666666667,
+    "endLng": -82.82916666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.5,
+    "endLng": -79,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 31.4375,
+    "endLng": -84.04166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.020833333333336,
+    "endLng": -75.20833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.11875,
+    "endLng": -85.28750000000001,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.12291666666666,
+    "endLng": -79.54583333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.077083333333334,
+    "endLng": -74.07916666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.0625,
+    "endLng": -86.375,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.6875,
+    "endLng": -73.95833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.145833333333336,
+    "endLng": -76.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.395833333333336,
+    "endLng": -80.70833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.9375,
+    "endLng": -81.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.9375,
+    "endLng": -81.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.729166666666664,
+    "endLng": -78.625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.8125,
+    "endLng": -75.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.0625,
+    "endLng": -76.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.31875,
+    "endLng": -78.77916666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.520833333333336,
+    "endLng": -79.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.979166666666664,
+    "endLng": -78.54166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.479166666666664,
+    "endLng": -84.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.520833333333336,
+    "endLng": -82.70833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 28.604166666666668,
+    "endLng": -81.45833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.3125,
+    "endLng": -81.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.229166666666664,
+    "endLng": -70.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 29.145833333333332,
+    "endLng": -81.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.6875,
+    "endLng": -82.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.6875,
+    "endLng": -82.70833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.6875,
+    "endLng": -82.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.854166666666664,
+    "endLng": -81.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.645833333333336,
+    "endLng": -74.125,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.9375,
+    "endLng": -78.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.020833333333336,
+    "endLng": -78.625,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.229166666666664,
+    "endLng": -70.95833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.770833333333336,
+    "endLng": -79.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.395833333333336,
+    "endLng": -86.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.354166666666664,
+    "endLng": -86.875,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.768750000000004,
+    "endLng": -76.1875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 28.4375,
+    "endLng": -81.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.145833333333336,
+    "endLng": -81.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.229166666666664,
+    "endLng": -81.20833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.0625,
+    "endLng": -86.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.3125,
+    "endLng": -79.375,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.4375,
+    "endLng": -82.29166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.3125,
+    "endLng": -80.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 37.110416666666666,
+    "endLng": -77.5625,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.354166666666664,
+    "endLng": -79.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 43.952083333333334,
+    "endLng": -78.30416666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.0625,
+    "endLng": -86.375,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.895833333333336,
+    "endLng": -86.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.0625,
+    "endLng": -76.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.479166666666664,
+    "endLng": -79.875,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.395833333333336,
+    "endLng": -80.70833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.479166666666664,
+    "endLng": -76.95833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.604166666666664,
+    "endLng": -77.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.270833333333336,
+    "endLng": -83.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.354166666666664,
+    "endLng": -84.45833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 30.979166666666668,
+    "endLng": -83.29166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.9375,
+    "endLng": -76.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.020833333333336,
+    "endLng": -78.70833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.020833333333336,
+    "endLng": -78.625,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.270833333333336,
+    "endLng": -76.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.4375,
+    "endLng": -81.375,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.11875,
+    "endLng": -85.28750000000001,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 33.729166666666664,
+    "endLng": -83.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.3125,
+    "endLng": -82.54166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.5625,
+    "endLng": -86.79166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.3125,
+    "endLng": -84.20833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 38.020833333333336,
+    "endLng": -79.04166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.520833333333336,
+    "endLng": -83.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.604166666666664,
+    "endLng": -74.20833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.104166666666664,
+    "endLng": -75.54166666666667,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 41.354166666666664,
+    "endLng": -82.04166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.729166666666664,
+    "endLng": -79.45833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.104166666666664,
+    "endLng": -79.875,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 40.395833333333336,
+    "endLng": -80.625,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 32.9375,
+    "endLng": -94.04166666666667,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.354166666666664,
+    "endLng": -84.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.270833333333336,
+    "endLng": -84.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.854166666666664,
+    "endLng": -88.95833333333333,
+    "color": "blue"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 42.9375,
+    "endLng": -85.20833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 35.479166666666664,
+    "endLng": -80.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.020833333333336,
+    "endLng": -78.79166666666667,
+    "color": "white"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 34.0625,
+    "endLng": -86.375,
+    "color": "red"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 39.270833333333336,
+    "endLng": -76.79166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 35.104166666666664,
+    "startLng": -78.875,
+    "endLat": 36.3125,
+    "endLng": -86.625,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 41.770833333333336,
+    "endLng": -87.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 35.5,
+    "endLng": -121,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 39.5,
+    "endLng": -77,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 30.0625,
+    "endLng": -92.125,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 32.5,
+    "endLng": -97,
+    "color": "green"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 40.104166666666664,
+    "endLng": -76.45833333333333,
+    "color": "green"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 42.520833333333336,
+    "endLng": -82.875,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 43.270833333333336,
+    "endLng": -79.875,
+    "color": "green"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 39.395833333333336,
+    "endLng": -80.20833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 35.3125,
+    "endLng": -85.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 39.395833333333336,
+    "startLng": -86.95833333333333,
+    "endLat": 40.4375,
+    "endLng": -80.29166666666667,
+    "color": "green"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 42.922916666666666,
+    "endLng": -88.04583333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 39.895833333333336,
+    "endLng": -86.375,
+    "color": "blue"
+  },
+  {
+    "startLat": 39.145833333333336,
+    "startLng": -86.54166666666667,
+    "endLat": 40.895833333333336,
+    "endLng": -81.20833333333333,
+    "color": "white"
+  },
+  {
+    "startLat": 30.395833333333332,
+    "startLng": -86.45833333333333,
+    "endLat": 43.3125,
+    "endLng": -74.95833333333333,
+    "color": "red"
+  },
+  {
+    "startLat": 30.395833333333332,
+    "startLng": -86.45833333333333,
+    "endLat": 36.479166666666664,
+    "endLng": -87.45833333333333,
+    "color": "white"
+  }
+];
 
+		
 		globe = new Globe(document.getElementById('globeViz'))
 			.globeImageUrl('//unpkg.com/three-globe/example/img/earth-night.jpg')
 			.arcsData(arcsData)
